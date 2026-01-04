@@ -1,0 +1,228 @@
+/* =========================================================
+   GLOBAL / LANDING PAGE (FIRST PAGE) – DO NOT TOUCH
+   ========================================================= */
+
+/* Page background */
+.landing-body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #020617, #0b1220);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Main landing card */
+.landing-card {
+    width: 1100px;
+    max-width: 95%;
+    min-height: 520px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: linear-gradient(135deg, #0b1220, #020617);
+    border-radius: 22px;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+    overflow: hidden;
+}
+
+/* Left image */
+.landing-left {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.hero-img {
+    width: 100%;
+    max-width: 460px;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+/* Right content */
+.landing-right {
+    padding: 80px 70px;
+    color: #ffffff;
+}
+
+.landing-right h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.landing-right p {
+    font-size: 18px;
+    color: #cbd5e1;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+/* =========================================================
+   PRIMARY BUTTON (USED EVERYWHERE)
+   ========================================================= */
+
+.primary-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    color: #ffffff;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.primary-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 35px rgba(59,130,246,0.5);
+}
+
+/* =========================================================
+   PREDICT PAGE (SECOND PAGE) – FIXED & CENTERED
+   ========================================================= */
+
+/* =========================
+   Prediction Page Form
+========================= */
+
+.form-card {
+  width: 500px;
+  max-width: 90%;
+  background: linear-gradient(135deg, #0b1220, #020617);
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+}
+
+.form-card h2 {
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-card input {
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.form-card input:focus {
+  box-shadow: 0 0 0 2px #2563eb;
+}
+
+.form-card .primary-btn {
+  margin-top: 10px;
+  width: 100%;
+}
+/* ==== Predict Page Spacing Upgrade ==== */
+
+.predict-card {
+    padding: 50px 50px 45px 50px !important;
+}
+
+/* Space between inputs */
+.predict-card input {
+    margin-bottom: 18px !important;
+}
+
+/* Bigger heading spacing */
+.predict-card h2 {
+    margin-bottom: 28px !important;
+    letter-spacing: 0.5px;
+}
+
+/* Button spacing */
+.predict-card .primary-btn {
+    margin-top: 20px;
+}
+
+/* Slightly taller inputs */
+.predict-card input {
+    height: 48px;
+    font-size: 15px;
+    padding-left: 18px;
+}
+
+
+/* =========================================================
+   RESULT PAGE (THIRD PAGE) – MODERN CARD
+   ========================================================= */
+/* ===== Prediction Result Page ===== */
+
+.result-card {
+    width: 520px;
+    max-width: 90%;
+    background: linear-gradient(135deg, #0b1220, #020617);
+    border-radius: 22px;
+    padding: 40px;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+    text-align: center;
+}
+
+.result-card h2 {
+    color: #ffffff;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.result-box {
+    background: rgba(255,255,255,0.05);
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+.result-box span {
+    display: block;
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.result-box strong {
+    color: #ffffff;
+    font-size: 20px;
+}
+
+/* ===== FIX FOR PREDICT PAGE FORM LAYOUT ===== */
+
+.predict-card form {
+    display: flex;
+    flex-direction: column;
+}
+/* ===== Predict Page Text Color (Match Result Page Exactly) ===== */
+.predict-card h2,
+.predict-card label {
+    color: #cbd5e1;
+}
+/* ============================= */
+/* Fix text color for 2nd page   */
+/* (match 3rd page style)       */
+/* ============================= */
+
+.predict-card h2 {
+    color: #ffffff; /* keep heading strong */
+}
+
+.predict-card input {
+    color: #0f172a; /* input text stays dark */
+}
+
+.predict-card input::placeholder {
+    color: #64748b; /* soft blue placeholder */
+}

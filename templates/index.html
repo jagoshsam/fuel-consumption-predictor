@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fuel Consumption Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="landing-body">
+
+<div class="landing-card">
+
+    <div class="landing-left">
+        <img src="{{ url_for('static', filename='images/fuel.png') }}" class="hero-img">
+    </div>
+
+    <div class="landing-right">
+    <h1>Fuel Consumption<br>Predictor</h1>
+    <p>An intelligent ML-based system to estimate daily fuel usage</p>
+
+    <a href="/predict" class="primary-btn">Predict Fuel</a>
+</div>
+
+</body>
+</html>

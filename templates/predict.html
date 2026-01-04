@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Predict Fuel</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="landing-body">
+
+<div class="predict-card">
+    <h2>Enter Vehicle Details</h2>
+
+    <form method="POST" action="/predict">
+
+        <input type="number" name="vehicles" placeholder="Number of Vehicles" required>
+        <input type="number" step="any" name="distance" placeholder="Avg Distance (km/day)" required>
+        <input type="number" step="any" name="mileage" placeholder="Mileage (km/l)" required>
+        <input type="number" step="any" name="price" placeholder="Fuel Price (₹/litre)" required>
+
+        <button type="submit" class="primary-btn">Predict Fuel</button>
+
+    </form>
+</div>
+
+</body>
+</html>
